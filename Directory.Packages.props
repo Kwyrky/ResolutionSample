@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
     <CentralPackageFloatingVersionsEnabled>true</CentralPackageFloatingVersionsEnabled>
-    <MonoGameVersion>3.8.6.1</MonoGameVersion>
+    <MonoGameVersion>3.8.7-preview.1</MonoGameVersion>
   </PropertyGroup>
 
   <ItemGroup>
